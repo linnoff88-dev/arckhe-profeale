@@ -14,7 +14,7 @@ venda.
 
 -   Plataforma Web
 -   Login individual para cada criança
--   Apenas seção de **Clases**
+-   Apenas seçêo de **Clases**
 -   Sem jogos complexos (por enquanto)
 -   Estrutura simples e profissional
 
@@ -25,11 +25,11 @@ venda.
 Plataforma utilizada: - InfinityFree (hospedagem gratuita)
 
 Passos: 1. Criar conta 2. Criar Hosting Account 3. Escolher subdomínio
-gratuito 4. Aguardar ativação
+gratuito 4. Aguardar ativaçêo
 
 ------------------------------------------------------------------------
 
-## Instalação do WordPress
+## Instalaçêo do WordPress
 
 1.  Acessar "Manage"
 2.  Abrir "Softaculous Apps Installer"
@@ -38,10 +38,10 @@ gratuito 4. Aguardar ativação
 5.  Configurar:
     -   HTTPS (se disponível)
     -   Nome do site
-    -   Usuário admin (não usar "admin")
+    -   Usuário admin (nêo usar "admin")
     -   Senha forte
     -   Email válido
-6.  Finalizar instalação
+6.  Finalizar instalaçêo
 
 Acesso ao painel: seusite.infinityfreeapp.com/wp-admin
 
@@ -74,11 +74,11 @@ Instalar 5. Ativar
 
 ## Sistema de Cursos (LMS)
 
-Plugin recomendado: - Tutor LMS (versão gratuita)
+Plugin recomendado: - Tutor LMS (versêo gratuita)
 
 Passos: 1. Plugins → Adicionar novo 2. Buscar "Tutor LMS" 3. Instalar 4.
 Ativar 5. Configurar assistente inicial: - Permitir registro de alunos -
-Criar páginas automaticamente - Papel padrão: Student - Ativar conclusão
+Criar páginas automaticamente - Papel padrêo: Student - Ativar conclusêo
 de aula
 
 ------------------------------------------------------------------------
@@ -87,9 +87,9 @@ de aula
 
 ### Página Inicial
 
--   Botão Entrar
--   Botão Criar Conta
--   Apresentação da plataforma
+-   Botêo Entrar
+-   Botêo Criar Conta
+-   Apresentaçêo da plataforma
 
 ### Área do Aluno (após login)
 
@@ -98,7 +98,7 @@ de aula
     -   Vídeo
     -   PDF
     -   Texto explicativo
-    -   Botão "Completar aula"
+    -   Botêo "Completar aula"
 
 ------------------------------------------------------------------------
 
@@ -112,15 +112,15 @@ de aula
 
 ------------------------------------------------------------------------
 
-## Visão Futura
+## Visêo Futura
 
-Possibilidades de expansão: - Jogos educativos - Gamificação -
+Possibilidades de expansêo: - Jogos educativos - Gamificaçêo -
 Assinatura mensal - Área para pais - Plataforma vendável
 
 ------------------------------------------------------------------------
 
 ## Mentalidade do Projeto
 
-Este não é apenas um site. É o início de um produto digital educacional.
+Este nêo é apenas um site. É o início de um produto digital educacional.
 
 Começar simples. Validar com alunos reais. Evoluir com estratégia.

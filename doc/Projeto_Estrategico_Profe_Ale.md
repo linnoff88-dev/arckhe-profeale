@@ -2,8 +2,8 @@
 
 ## 🎯 Posicionamento
 
-Não somos apenas uma plataforma de aulas. Somos um **Programa
-Estruturado de Imersão Infantil em Espanhol**, com método próprio e foco
+Nêo somos apenas uma plataforma de aulas. Somos um **Programa
+Estruturado de Imersêo Infantil em Espanhol**, com método próprio e foco
 em fala rápida e progresso visível para os pais.
 
 ------------------------------------------------------------------------
@@ -28,7 +28,7 @@ Clara. Mensurável. Vendável.
 3.  🎮 Aplicar (Mini desafios)
 4.  🏅 Conquistar (Sistema de progresso)
 
-Não vendemos aulas. Vendemos um MÉTODO.
+Nêo vendemos aulas. Vendemos um MÉTODO.
 
 ------------------------------------------------------------------------
 
@@ -46,7 +46,7 @@ Não vendemos aulas. Vendemos um MÉTODO.
 -   Vídeo de 5--8 minutos
 -   1 desafio simples
 -   1 frase-chave da semana
--   Botão "Missão Concluída"
+-   Botêo "Missêo Concluída"
 
 Sem PDFs longos. Criança quer dinâmica. Pai quer resultado.
 
@@ -72,28 +72,28 @@ personalizada
 Ao final de cada módulo: - Frases que a criança já fala - Vocabulário
 aprendido - Próximo objetivo
 
-Pais compram evolução visível.
+Pais compram evoluçêo visível.
 
 ------------------------------------------------------------------------
 
 ## 💰 Modelo de Negócio
 
-### Opção 1 -- Assinatura Mensal
+### Opçêo 1 -- Assinatura Mensal
 
 R\$ 49 -- R\$ 97
 
-### Opção 2 -- Programa Fechado (8 semanas)
+### Opçêo 2 -- Programa Fechado (8 semanas)
 
 R\$ 297 -- R\$ 497
 
-Recomendação inicial: Começar com programa fechado para vender
-transformação.
+Recomendaçêo inicial: Começar com programa fechado para vender
+transformaçêo.
 
 ------------------------------------------------------------------------
 
 ## 📢 Posicionamento de Marketing
 
-Não comunicar: "Venha aprender espanhol."
+Nêo comunicar: "Venha aprender espanhol."
 
 Comunicar: "Seu filho pode aprender um segundo idioma de forma leve,
 estruturada e com resultados reais."
@@ -102,7 +102,7 @@ estruturada e com resultados reais."
 
 ## 📈 Estratégia de Crescimento
 
-### Fase 1 -- Validação
+### Fase 1 -- Validaçêo
 
 -   20 a 50 alunos
 -   Ajustes no método
@@ -111,7 +111,7 @@ estruturada e com resultados reais."
 ### Fase 2 -- Autoridade
 
 -   Instagram focado em pais
--   Conteúdo sobre educação bilíngue
+-   Conteúdo sobre educaçêo bilíngue
 -   Bastidores do método
 
 ### Fase 3 -- Escala
@@ -132,5 +132,5 @@ Diferencial: Estrutura + progresso visível + leveza
 
 ------------------------------------------------------------------------
 
-Este não é apenas um curso. É o início de uma marca educacional
+Este nêo é apenas um curso. É o início de uma marca educacional
 escalável.
